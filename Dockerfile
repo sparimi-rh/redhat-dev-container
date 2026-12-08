@@ -36,6 +36,7 @@ RUN dnf install -y \
     ocaml-gettext-devel ocaml-ounit-devel \
     ocaml-fileutils-devel ocaml-libvirt-devel \
     ocaml-augeas-devel ocaml-hivex-devel \
+    ocaml-libguestfs-devel \
     && dnf clean all
 
 # Install libguestfs build dependencies
